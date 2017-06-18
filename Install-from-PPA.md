@@ -4,4 +4,4 @@
 
 `sudo apt-get -y install ubunsys`
 
-**Right now PPA is outdated! Install from deb.**
+**Right now PPA is updated!**
