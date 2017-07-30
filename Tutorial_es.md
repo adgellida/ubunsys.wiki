@@ -1,4 +1,6 @@
-1. Abre el programa y clicka en la flecha verde para actualizar los scripts. Por ahora, esto es manual.
+1. Ahora la actualización de scripts es silenciosa al abrir el programa. Si quieres hacerlo manual clicka en la flecha verde para actualizar los scripts.
+
+Now scripts update is silent at app start. If you want to do it manually click on green arrow to update all scripts.
 
 2. Pulsa en 'Habilitar sudo sin contraseña - todo' si no lo has hecho todavía.
 
