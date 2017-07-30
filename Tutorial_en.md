@@ -1,4 +1,4 @@
-1. Open program and click on green arrow to update all scripts. By now this is manual.
+1. Now scripts update is silent at app start. If you want to do it manually click on green arrow to update all scripts.
 
 2. Push on 'Enable sudo without pass all' if you don't do it yet.
 
