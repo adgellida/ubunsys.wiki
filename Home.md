@@ -5,3 +5,5 @@ Welcome to the ubunsys wiki!
 [Tutorial_en](https://github.com/adgellida/ubunsys/wiki/Tutorial_en)
 
 [Tutorial_es](https://github.com/adgellida/ubunsys/wiki/Tutorial_es)
+
+[Common errors](https://github.com/adgellida/ubunsys/wiki/Common-errors)
