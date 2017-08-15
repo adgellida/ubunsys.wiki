@@ -1,11 +1,17 @@
 Welcome to the ubunsys wiki!
 
+**English**
+
 [Install from PPA](https://github.com/adgellida/ubunsys/wiki/Install-from-PPA)
 
 [Tutorial_en](https://github.com/adgellida/ubunsys/wiki/Tutorial_en)
 
-[Tutorial_es](https://github.com/adgellida/ubunsys/wiki/Tutorial_es)
-
 [Common errors](https://github.com/adgellida/ubunsys/wiki/Common-errors)
+
+**Spanish**
+
+[Instalar desde PPA](https://github.com/adgellida/ubunsys/wiki/Install-from-PPA)
+
+[Tutorial_es](https://github.com/adgellida/ubunsys/wiki/Tutorial_es)
 
 [Errores comunes](https://github.com/adgellida/ubunsys/wiki/Errores-comunes)
