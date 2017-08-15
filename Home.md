@@ -8,4 +8,4 @@ Welcome to the ubunsys wiki!
 
 [Common errors](https://github.com/adgellida/ubunsys/wiki/Common-errors)
 
-[Common errors](https://github.com/adgellida/ubunsys/wiki/Errores-comunes)
+[Errores comunes](https://github.com/adgellida/ubunsys/wiki/Errores-comunes)
