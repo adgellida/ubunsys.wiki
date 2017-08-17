@@ -8,7 +8,7 @@
 ## <a name="Support"></a>Support priorities for new features and bugfixes
 
 1) [Bounties](https://www.bountysource.com/teams/ubunsys)
-2) [Community Support](https://github.com/ubunsys/ubunsys/issues)
+2) [Community Support](https://github.com/adgellida/ubunsys/issues)
 
 ## <a name="Tutorials"></a>Tutorials
 
