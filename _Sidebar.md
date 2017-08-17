@@ -2,8 +2,8 @@
 
 ## <a name="General"></a>General
 
-* [About](https://github.com/ubunsys/ubunsys/wiki)
-* [FAQ](https://github.com/ubunsys/ubunsys/wiki/FAQ)
+* [About](https://github.com/adgellida/ubunsys/wiki)
+* [FAQ](https://github.com/adgellida/ubunsys/wiki/FAQ)
 
 ## <a name="Support"></a>Support priorities for new features and bugfixes
 
