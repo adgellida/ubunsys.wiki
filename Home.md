@@ -10,7 +10,7 @@ Welcome to the ubunsys wiki!
 
 **Spanish**
 
-[Instalar desde PPA](https://github.com/adgellida/ubunsys/wiki/Install-from-PPA)
+[Instalar desde PPA](https://github.com/adgellida/ubunsys/wiki/Instalar-desde-PPA)
 
 [Tutorial_es](https://github.com/adgellida/ubunsys/wiki/Tutorial_es)
 
