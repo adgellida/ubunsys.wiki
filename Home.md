@@ -8,7 +8,7 @@ Welcome to the ubunsys wiki!
 
 [Common errors](https://github.com/adgellida/ubunsys/wiki/Common-errors)
 
-[Support versions](https://github.com/adgellida/ubunsys/wiki/Supported-versions)
+[Supported versions](https://github.com/adgellida/ubunsys/wiki/Supported-versions)
 
 **Spanish**
 
