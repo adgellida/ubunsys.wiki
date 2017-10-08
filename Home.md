@@ -8,6 +8,8 @@ Welcome to the ubunsys wiki!
 
 [Common errors](https://github.com/adgellida/ubunsys/wiki/Common-errors)
 
+[Support versions](https://github.com/adgellida/ubunsys/wiki/Support-versions)
+
 **Spanish**
 
 [Instalar desde PPA](https://github.com/adgellida/ubunsys/wiki/Instalar-desde-PPA)
@@ -15,3 +17,5 @@ Welcome to the ubunsys wiki!
 [Tutorial_es](https://github.com/adgellida/ubunsys/wiki/Tutorial_es)
 
 [Errores comunes](https://github.com/adgellida/ubunsys/wiki/Errores-comunes)
+
+[Soporte de versiones](https://github.com/adgellida/ubunsys/wiki/Soporte-de-versiones)
