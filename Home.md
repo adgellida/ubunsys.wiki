@@ -18,4 +18,4 @@ Welcome to the ubunsys wiki!
 
 [Errores comunes](https://github.com/adgellida/ubunsys/wiki/Errores-comunes)
 
-[Soporte de versiones](https://github.com/adgellida/ubunsys/wiki/Versiones-soportadas)
+[Versiones soportadas](https://github.com/adgellida/ubunsys/wiki/Versiones-soportadas)
