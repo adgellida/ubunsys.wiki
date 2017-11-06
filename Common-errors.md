@@ -9,3 +9,7 @@ You don't have the correct version of libraries installed in your system. One so
 `LD_LIBRARY_PATH=/home/$USER/.Qt5.8.0/5.8/gcc_64/lib /usr/bin/ubunsys`
 
 This is only an example.
+
+**no messages on log update scripts**
+
+Uninstall and reinstall app.
