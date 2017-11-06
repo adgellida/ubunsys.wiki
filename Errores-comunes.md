@@ -9,3 +9,7 @@ No tiene la versión correcta de las librerías instaladas en su sistema. Una so
 `LD_LIBRARY_PATH=/home/$USER/.Qt5.8.0/5.8/gcc_64/lib /usr/bin/ubunsys`
 
 Esto es sólo un ejemplo
+
+**no hay mensajes en el log de actualización de scripts**
+
+Desinstalar y reinstalar la app.
