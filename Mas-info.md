@@ -73,6 +73,8 @@ Desarrollo
 POR HACER
 =============================================
 
+* Mejorar el añadido de repositorios.
+
 * Caja de búsqueda.
 
 * Mejorar las fuentes de Ubuntu.
