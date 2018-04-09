@@ -7,7 +7,7 @@ What this program does
 
 ##### Tweaks
 
-* Enable-disable sudo without a password. This is usually for security when you execute the sudo command you are prompted for a password, but it can be tedious to put in a password each time you execute an elevated permission action, so I recommend to push this button when you don't need this security and want speed. **be sure once you are done to disable this function to restore security to your system.**
+* Enable-disable sudo without a password. This is usually for security when you execute the sudo command you are prompted for a password, but it can be tedious to put in a password each time you execute an elevated permission action, so I recommend to push this button when you don't need this security and want speed. **Be sure once you are done to disable this function to restore security to your system.**
 
 * Enable-disable asterisks (when you put password in for the terminal), hibernation, or firewall.
 
@@ -69,7 +69,9 @@ Development
 TO DO
 =============================================
 
-* Search box.
+* Improve repo additions.
+
+* Search box function.
 
 * Improve ubuntu fonts.
 
