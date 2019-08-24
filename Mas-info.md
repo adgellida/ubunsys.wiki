@@ -37,7 +37,7 @@ Dependencias
 
 Instalables automáticamente desde repositorios oficiales:
 
-`git, nano, wget, xdg-utils, xterm, ufw, curl, sudo`
+`git, nano, wget, xdg-utils, xterm, ufw, curl, sqlite, sudo`
 
 Y librerías Qt.
 
