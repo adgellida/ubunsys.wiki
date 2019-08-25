@@ -1,1 +1,1 @@
-Operative versions: Only uploaded for dingo, but works from 14.04 to up due security reasons.
+Only uploaded for dingo, but works from 14.04 to up due security reasons.
